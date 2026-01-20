@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #7B52F4;
+  --primary-dark: #5F3DC4;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
